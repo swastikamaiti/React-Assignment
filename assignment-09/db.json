@@ -1,0 +1,10 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Welcome to Blog Studio",
+      "content": "This is a starter post. Edit or delete it, or create a new blog post.",
+      "author": "Admin"
+    }
+  ]
+}
